@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#1565C0</color>
+    <color name="brand_primary_dark">#0D47A1</color>
+    <color name="bubble_received">#FFFFFF</color>
+    <color name="bubble_received_text">#1A1A1A</color>
+    <color name="bubble_received_time">#90A4AE</color>
+    <color name="bubble_sent">#1565C0</color>
+    <color name="bubble_sent_text">#FFFFFF</color>
+    <color name="bubble_sent_time">#BBDEFB</color>
+    <color name="bubble_stroke">#E0E0E0</color>
+    <color name="chat_bg">#F0F2F5</color>
+    <color name="disconnect_red">#C62828</color>
+    <color name="input_bar_bg">#FFFFFF</color>
+    <color name="input_field_bg">#F0F2F5</color>
+    <color name="status_connected">#2E7D32</color>
+    <color name="status_connecting">#F9A825</color>
+    <color name="status_disconnected">#9E9E9E</color>
+    <color name="system_text">#607D8B</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">ESP32 Wi-Fi Chat</string>
+    <style name="Theme.ESP32WiFiChat" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/brand_primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
