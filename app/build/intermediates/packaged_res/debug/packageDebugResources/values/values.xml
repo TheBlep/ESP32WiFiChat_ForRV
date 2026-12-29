@@ -1,28 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="brand_primary">#1565C0</color>
-    <color name="brand_primary_dark">#0D47A1</color>
-    <color name="bubble_received">#FFFFFF</color>
-    <color name="bubble_received_text">#1A1A1A</color>
-    <color name="bubble_received_time">#90A4AE</color>
-    <color name="bubble_sent">#1565C0</color>
-    <color name="bubble_sent_text">#FFFFFF</color>
-    <color name="bubble_sent_time">#BBDEFB</color>
-    <color name="bubble_stroke">#E0E0E0</color>
-    <color name="chat_bg">#F0F2F5</color>
-    <color name="disconnect_red">#C62828</color>
-    <color name="input_bar_bg">#FFFFFF</color>
-    <color name="input_field_bg">#F0F2F5</color>
-    <color name="status_connected">#2E7D32</color>
-    <color name="status_connecting">#F9A825</color>
-    <color name="status_disconnected">#9E9E9E</color>
-    <color name="system_text">#607D8B</color>
+    <color name="black">#000000</color>
+    <color name="brand_primary">#007A80</color>
+    <color name="brand_primary_dark">#000000</color>
+    <color name="bubble_received">#0E0D1C</color>
+    <color name="bubble_received_text">#00FFFF</color>
+    <color name="bubble_received_time">#00999F</color>
+    <color name="bubble_sent">#24082B</color>
+    <color name="bubble_sent_text">#FF55FF</color>
+    <color name="bubble_sent_time">#B86AB8</color>
+    <color name="bubble_stroke">#00FFFF</color>
+    <color name="chat_bg">#000000</color>
+    <color name="disconnect_red">#D5003F</color>
+    <color name="input_bar_bg">#000000</color>
+    <color name="input_field_bg">#0E0D1C</color>
+    <color name="status_connected">#00E676</color>
+    <color name="status_connecting">#FFD600</color>
+    <color name="status_disconnected">#6E6B80</color>
+    <color name="system_text">#CC00CC</color>
     <color name="white">#FFFFFFFF</color>
     <string name="app_name">ESP32 Wi-Fi Chat</string>
-    <style name="Theme.ESP32WiFiChat" parent="Theme.Material3.Light.NoActionBar">
-        <item name="colorPrimary">@color/brand_primary</item>
-        <item name="colorOnPrimary">@color/white</item>
-        <item name="android:statusBarColor">@color/brand_primary_dark</item>
+    <style name="Theme.ESP32WiFiChat" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#00FFFF</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSurface">#0E0D1C</item>
+        <item name="colorOnSurface">#00FFFF</item>
+        <item name="colorOnSurfaceVariant">#FF55FF</item>
+        <item name="colorOutline">#00999F</item>
+        <item name="android:textColorHint">#B86AB8</item>
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
         <item name="android:windowLightStatusBar">false</item>
     </style>
 </resources>

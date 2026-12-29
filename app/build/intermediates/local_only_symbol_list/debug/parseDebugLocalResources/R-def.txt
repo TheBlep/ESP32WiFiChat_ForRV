@@ -1,5 +1,6 @@
 R_DEF: Internal format may change without notice
 local
+color black
 color brand_primary
 color brand_primary_dark
 color bubble_received

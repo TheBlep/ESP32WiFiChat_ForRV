@@ -4,15 +4,19 @@
         "source": "com.example.esp32chat.app-main-34:/layout/activity_main.xml"
     },
     {
-        "merged": "com.example.esp32chat.app-mergeDebugResources-31:/layout/item_message_received.xml",
-        "source": "com.example.esp32chat.app-main-34:/layout/item_message_received.xml"
+        "merged": "/home/spit/.gradle/daemon/8.13/com.example.esp32chat.app-mergeDebugResources-31:/layout/activity_main.xml",
+        "source": "/home/spit/.gradle/daemon/8.13/com.example.esp32chat.app-main-34:/layout/activity_main.xml"
     },
     {
-        "merged": "com.example.esp32chat.app-mergeDebugResources-31:/layout/item_message_system.xml",
-        "source": "com.example.esp32chat.app-main-34:/layout/item_message_system.xml"
+        "merged": "/home/spit/.gradle/daemon/8.13/com.example.esp32chat.app-mergeDebugResources-31:/layout/item_message_received.xml",
+        "source": "/home/spit/.gradle/daemon/8.13/com.example.esp32chat.app-main-34:/layout/item_message_received.xml"
     },
     {
-        "merged": "com.example.esp32chat.app-mergeDebugResources-31:/layout/item_message_sent.xml",
-        "source": "com.example.esp32chat.app-main-34:/layout/item_message_sent.xml"
+        "merged": "/home/spit/.gradle/daemon/8.13/com.example.esp32chat.app-mergeDebugResources-31:/layout/item_message_system.xml",
+        "source": "/home/spit/.gradle/daemon/8.13/com.example.esp32chat.app-main-34:/layout/item_message_system.xml"
+    },
+    {
+        "merged": "/home/spit/.gradle/daemon/8.13/com.example.esp32chat.app-mergeDebugResources-31:/layout/item_message_sent.xml",
+        "source": "/home/spit/.gradle/daemon/8.13/com.example.esp32chat.app-main-34:/layout/item_message_sent.xml"
     }
 ]

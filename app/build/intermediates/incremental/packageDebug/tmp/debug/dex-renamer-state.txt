@@ -1,4 +1,4 @@
-#Tue Dec 29 21:08:02 CET 2026
+#Tue Dec 29 23:43:27 CET 2026
 base.0=/home/spit/Documents/Project files/Code/ESP32WiFiChat_ForRV/app/build/intermediates/dex/debug/mergeExtDexDebug/classes.dex
 base.1=/home/spit/Documents/Project files/Code/ESP32WiFiChat_ForRV/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
 base.2=/home/spit/Documents/Project files/Code/ESP32WiFiChat_ForRV/app/build/intermediates/dex/debug/mergeProjectDexDebug/14/classes.dex
