@@ -1,4 +1,4 @@
-# ESP32 Wi-Fi Chat
+# ESP32 Wi-Fi Chat(edit)
 
 A beginner Android app + ESP32 firmware that talk **directly** over Wi-Fi (no router)
 and send/receive text messages over a TCP socket.
