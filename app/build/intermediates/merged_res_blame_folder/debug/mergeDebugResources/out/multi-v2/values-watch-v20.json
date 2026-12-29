@@ -4,7 +4,7 @@
             "outputFile": "com.example.esp32chat.app-mergeDebugResources-30:/values-watch-v20/values-watch-v20.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\M. Abu Bakar\\.gradle\\caches\\8.13\\transforms\\c0c50d3b214ca679e1d03aaeee427db4\\transformed\\appcompat-1.7.0\\res\\values-watch-v20\\values-watch-v20.xml",
+                    "source": "/home/spit/.gradle/caches/8.13/transforms/c0c50d3b214ca679e1d03aaeee427db4/transformed/appcompat-1.7.0/res/values-watch-v20/values-watch-v20.xml",
                     "from": {
                         "startLines": "2,5,8",
                         "startColumns": "4,4,4",
